@@ -1,0 +1,127 @@
+.contact {
+  position: relative;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+  background-image: url("https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  overflow: hidden;
+  
+  
+}
+
+/* Overlay */
+.contact-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient( to left,rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 2.88)
+  );
+  z-index: 1;
+}
+
+/* Content */
+.contact-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  
+}
+
+.contact-content h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.contact-content h1 span {
+  color: #f5b400;
+}
+
+.contact-content p {
+  color: #cfcfcf;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Form */
+.contact-form {
+  display: flex;
+  gap: 16px;
+}
+
+.contact-form input {
+  flex: 1;
+  height: 54px;
+  padding: 0 20px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background-color: #1e1f26;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+/* ✨ Input focus animation */
+.contact-form input:focus {
+  border-color: #f5b400;
+  box-shadow: 0 0 0 3px rgba(245, 180, 0, 0.25);
+  background-color: #22232b;
+}
+
+.contact-form input::placeholder {
+  color: #9a9a9a;
+}
+
+/* 🔥 Glow button */
+.contact-form button {
+  height: 54px;
+  padding: 0 30px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: #f5b400;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 20px rgba(245, 180, 0, 0.7),
+    0 0 40px rgba(245, 180, 0, 0.4);
+}
+
+.contact-form button:active {
+  transform: scale(0.98);
+}
+
+/* Status text */
+.form-status {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #f5b400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-content h1 {
+    font-size: 32px;
+  }
+
+  .contact-form {
+    flex-direction: column;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
